@@ -7,11 +7,10 @@ export const portfolioConfig = {
   personal: {
     name: "Blake Morgan",
     title: "Performer • Musician • Music Director",
-    subtitle: "Member AEA",
     bio: {
       short: "Blake Morgan is a versatile performer and music director with extensive experience across theatre, percussion, and musical direction.",
       full: [
-        "Blake Morgan is a versatile performer and music director with extensive experience across theatre, percussion, and musical direction. As a member of Actors' Equity Association (AEA), Blake brings professionalism and excellence to every project.",
+        "Blake Morgan is a versatile performer and music director with extensive experience across theatre, percussion, and musical direction. Blake brings professionalism and excellence to every project.",
         "With a degree in Percussion Performance from Brigham Young University, Blake has performed with prestigious organizations including the Blue Stars Drum & Bugle Corps, BYU Philharmonic Orchestra, and various theatre companies throughout Utah.",
         "Blake's unique combination of musical expertise, technical skills, and performance experience makes him an invaluable asset to any production or musical ensemble."
       ]
@@ -199,8 +198,8 @@ export const portfolioConfig = {
   // Site Configuration
   site: {
     title: "Blake Morgan | Performer & Music Director",
-    description: "Professional performer, music director, and musician. Member AEA with extensive experience in theatre, percussion, and musical direction.",
-    keywords: ["Blake Morgan", "performer", "music director", "theatre", "percussion", "AEA", "Utah theatre"],
+    description: "Professional performer, music director, and musician. Performer with extensive experience in theatre, percussion, and musical direction.",
+    keywords: ["Blake Morgan", "performer", "music director", "theatre", "percussion", "Utah theatre"],
     url: "https://blakemorgan.me"
   }
 };

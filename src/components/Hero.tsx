@@ -41,7 +41,6 @@ const Hero = () => {
             <div className="text-2xl sm:text-3xl lg:text-4xl text-white mb-8 font-light drop-shadow-lg">
               <p className="mb-2">Performer • Musician</p>
               <p className="mb-4">Music Director</p>
-              <p className="text-lg sm:text-xl text-blue-100 font-medium">Member AEA</p>
             </div>
 
             {/* Key Skills */}

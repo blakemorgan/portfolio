@@ -10,7 +10,7 @@ const Footer = () => {
               Professional performer, music director, and musician bringing artistry and excellence to every project.
             </p>
             <div className="text-sm text-gray-500">
-              Member AEA | Pianist | Percussionist
+              Singer | Pianist | Percussionist
             </div>
           </div>
 

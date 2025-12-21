@@ -14,15 +14,15 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Blake Morgan | Performer & Music Director",
-  description: "Professional performer, music director, and musician. Member AEA with extensive experience in theatre, percussion, and musical direction.",
-  keywords: ["Blake Morgan", "performer", "music director", "theatre", "percussion", "AEA", "pianist", "vocalist", "tenor"],
+  description: "Professional performer, music director, and musician. Performer with extensive experience in theatre, percussion, and musical direction.",
+  keywords: ["Blake Morgan", "performer", "music director", "theatre", "percussion", "pianist", "vocalist", "tenor"],
   authors: [{ name: "Blake Morgan" }],
   icons: {
     icon: "/favicon-32x32.png",
   },
   openGraph: {
     title: "Blake Morgan | Performer & Music Director",
-    description: "Professional performer, music director, and musician. Member AEA with extensive experience in theatre, percussion, and musical direction.",
+    description: "Professional performer, music director, and musician. Performer with extensive experience in theatre, percussion, and musical direction.",
     url: "https://blakemorgan.me",
     siteName: "Blake Morgan Portfolio",
     type: "website",

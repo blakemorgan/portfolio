@@ -16,7 +16,7 @@ const About = () => {
             <div className="prose prose-lg text-gray-200 space-y-4">
               <p>
                 Blake Morgan is a versatile performer and music director with extensive experience across theatre, percussion, and musical direction. 
-                As a member of Actors' Equity Association (AEA), Blake brings professionalism and excellence to every project.
+                Blake brings professionalism and excellence to every project.
               </p>
               <p>
                 With music training from Brigham Young University, Blake has performed with prestigious organizations 
